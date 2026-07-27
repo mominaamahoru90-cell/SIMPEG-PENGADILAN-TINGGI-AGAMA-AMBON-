@@ -1,0 +1,6 @@
+{
+  "name": "SIMPEG Pengadilan Tinggi Agama Ambon",
+  "description": "Sistem Informasi Kepegawaian berbasis web untuk Pengadilan Tinggi Agama Ambon dengan pengelolaan data karyawan, absensi real-time, izin, cuti, serta laporan dan pengawasan disiplin.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
